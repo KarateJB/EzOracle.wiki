@@ -1,4 +1,4 @@
-EzOracle 是一套可以連線到 Oracle Database 以執行 SQL 指令的 open source 軟體。 除了查詢/新增/修改/刪除資料，它更具備了管理使用者的Table Schema document、個人化介面。 
+EzOracle 是一套可以連線到 Oracle Database 以執行 SQL 指令的 open source 用戶端軟體。 除了查詢/新增/修改/刪除資料，它更具備了管理使用者的Table Schema document、個人化介面。 
 
 ## 環境需求
 
