@@ -1,6 +1,4 @@
-# EzOracle v3.0.0
-
-EzOracle 是一套可以連線到Oracle Database，執行SQL指令的軟體。 除了查詢資料，它更具備了管理使用者的Table Schema document、個人化介面、和極佳的使用者體驗。 
+> EzOracle 是一套可以連線到Oracle Database，執行SQL指令的軟體。 除了查詢資料，它更具備了管理使用者的Table Schema document、個人化介面。 
 
 ## 環境需求
 
@@ -32,21 +30,21 @@ EzOracle 是一套可以連線到Oracle Database，執行SQL指令的軟體。 �
 
 連線失敗，會顯示相關失敗訊息：
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/003.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/004.jpg)
 
 
 ### 查詢 SQL
 
 可從「表格名稱」下拉式選單選擇要查詢的表格，再點選【加入】。
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/004.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/005.jpg)
 
 
 可看到SQL指令區已自動加入SQL，點選【查詢】(F5)，即可顯示查詢結果。
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/005.jpg)
-
 ![](https://github.com/KarateJB/EzOracle/blob/master/assets/006.jpg)
+
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/007.jpg)
 
 查詢出來的資料可另存成Excel或是圖檔。
 
@@ -55,32 +53,32 @@ EzOracle 是一套可以連線到Oracle Database，執行SQL指令的軟體。 �
 
 預設的查詢無法做rollback， 如果需要啟用rollback (備註1.)功能， 請勾選「資料還原」後再進行查詢。
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/007.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/008.jpg)
 
 執行更新SQL後，如要rollback，請從主選單選擇【編輯】→【資料還原】→【Rollback】
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/008.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/009.jpg)
 
 Rollback的訊息：
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/009.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/010.jpg)
 
 如果是要Commit，請從主選單選擇【編輯】→【資料還原】→【Commit】
 
 如果在關閉程式前，仍有未Commit/Rollback的SQL，系統會顯示警告訊息。
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/010.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/011.jpg)
 
 
 ## 個人化介面
 
 選擇【檔案】→【詳細設定】
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/011.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/012.jpg)
 
 可對音效及背景色、圖片進行設定。
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/012.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/013.jpg)
 
 
 
@@ -88,12 +86,9 @@ Rollback的訊息：
 
 進入【檔案】→【詳細設定】
 
-![](https://github.com/KarateJB/EzOracle/blob/master/assets/013.jpg)
+![](https://github.com/KarateJB/EzOracle/blob/master/assets/014.jpg)
 
 可開啟本機上的 Table Schema 或相關文件做管理。 設定完成後，未來可直接從此處開啟文件閱讀。
-
-
-
 
 
 
